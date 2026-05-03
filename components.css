@@ -1,0 +1,599 @@
+/* ===========================
+   HOW TO KNOW KAILA — components.css
+   Reusable components
+   =========================== */
+
+/* ======== CARD ======== */
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.card:hover {
+  border-color: var(--yellow);
+}
+
+.card-yellow {
+  background: var(--yellow-pale);
+  border-color: var(--yellow);
+}
+
+.card-blue {
+  background: var(--blue-pale);
+  border-color: var(--blue-light);
+}
+
+.card-rose {
+  background: var(--rose-light);
+  border-color: var(--rose);
+}
+
+/* ======== BADGE ======== */
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-right: 6px;
+  margin-bottom: 6px;
+}
+
+.badge-yellow { background: var(--yellow); color: var(--text); }
+.badge-blue   { background: var(--blue-light); color: var(--blue); }
+.badge-rose   { background: var(--rose-light); color: var(--rose); }
+
+/* ======== POST META ======== */
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.post-date {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+/* ======== POST TITLE ======== */
+.post-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  color: var(--text);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+/* ======== SONG LIST ======== */
+.song-list {
+  list-style: none;
+  margin-top: 12px;
+}
+
+.song-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.song-list li:last-child {
+  border-bottom: none;
+}
+
+.song-num {
+  width: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-light);
+  font-weight: 700;
+}
+
+.song-info { flex: 1; }
+
+.song-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.song-artist {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.song-tag {
+  font-size: 11px;
+  background: var(--yellow-light);
+  color: var(--text);
+  padding: 2px 9px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* ======== MOVIE CARD GRID ======== */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.movie-card {
+  background: var(--yellow-pale);
+  border: 1px solid var(--yellow);
+  border-radius: 12px;
+  padding: 1.1rem;
+  transition: transform 0.15s;
+}
+
+.movie-card:hover {
+  transform: translateY(-3px);
+}
+
+.movie-icon {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.movie-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.movie-year {
+  font-size: 11px;
+  color: var(--text-light);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.movie-note {
+  font-size: 13px;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+
+/* ======== PET CARD ======== */
+.pet-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  margin-bottom: 1rem;
+}
+
+.pet-card.gone {
+  background: #FAFAFA;
+  opacity: 0.85;
+}
+
+.pet-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  background: var(--yellow-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.pet-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.pet-label {
+  font-size: 11px;
+  color: var(--text-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.pet-desc {
+  font-size: 13px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+.pet-tag {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 11px;
+  padding: 2px 9px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.pet-tag.alive {
+  background: #E3F2EB;
+  color: #3A7A5A;
+}
+
+.pet-tag.gone {
+  background: var(--blue-light);
+  color: var(--blue);
+}
+
+/* ======== FRIEND CARD ======== */
+.friend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.friend-card {
+  background: var(--warm-white);
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 1.2rem 1rem;
+  text-align: center;
+}
+
+.friend-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0 auto 10px;
+}
+
+.av-y { background: var(--yellow); color: var(--text); }
+.av-b { background: var(--blue-light); color: var(--blue); }
+.av-r { background: var(--rose-light); color: var(--rose); }
+
+.friend-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.friend-role {
+  font-size: 11px;
+  color: var(--text-light);
+  margin-bottom: 6px;
+}
+
+.friend-note {
+  font-size: 12px;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+
+/* ======== FAMILY ROW ======== */
+.fam-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.fam-row:last-child {
+  border-bottom: none;
+}
+
+.fam-av {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.fam-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.fam-label {
+  font-size: 11px;
+  color: var(--text-light);
+  margin-bottom: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.fam-desc {
+  font-size: 13px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* ======== POEM ======== */
+.poem-block {
+  border-left: 3px solid var(--rose);
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: var(--text-mid);
+  line-height: 2.1;
+  background: var(--rose-light);
+  border-radius: 0 10px 10px 0;
+}
+
+.poem-block em {
+  color: var(--rose);
+  font-style: italic;
+}
+
+/* ======== TIMELINE / EDUCATION ======== */
+.timeline {
+  list-style: none;
+  position: relative;
+  padding-left: 24px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--yellow);
+}
+
+.timeline li {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.timeline li::before {
+  content: '';
+  position: absolute;
+  left: -21px;
+  top: 7px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--yellow);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px var(--yellow);
+}
+
+.timeline-year {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--blue);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.timeline-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.timeline-sub {
+  font-size: 13px;
+  color: var(--text-mid);
+}
+
+/* ======== ROUTINE ITEM ======== */
+.routine-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 1.2rem;
+}
+
+.routine-time {
+  width: 72px;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--blue);
+  padding-top: 2px;
+}
+
+.routine-body {
+  flex: 1;
+}
+
+.routine-label {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.routine-detail {
+  font-size: 13px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* ======== PILL LIST ======== */
+.pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pill {
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--yellow-light);
+  color: var(--text);
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--yellow);
+}
+
+.pill-blue {
+  background: var(--blue-pale);
+  color: var(--blue);
+  border-color: var(--blue-light);
+}
+
+/* ======== SECTION TITLE ======== */
+.section-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* ======== HOME HERO SPECIAL ======== */
+.home-hero {
+  background: var(--yellow);
+  padding: 3.5rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hero::before {
+  content: '♡';
+  position: absolute;
+  font-size: 200px;
+  color: rgba(255,255,255,0.15);
+  top: -40px; right: -20px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.home-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.home-hero h1 em {
+  font-style: italic;
+}
+
+.home-hero .tagline {
+  font-size: 15px;
+  color: rgba(44,24,16,0.7);
+  max-width: 500px;
+  margin: 0 auto 1.5rem;
+}
+
+.home-hero .cta-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s;
+  letter-spacing: 0.02em;
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn-dark {
+  background: var(--text);
+  color: var(--yellow);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--text);
+  color: var(--text);
+}
+
+/* ======== HOME GRID ======== */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.home-tile {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: var(--text);
+  display: block;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.home-tile:hover {
+  transform: translateY(-3px);
+  border-color: var(--yellow);
+}
+
+.home-tile .tile-icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.home-tile .tile-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.home-tile .tile-desc {
+  font-size: 12px;
+  color: var(--text-mid);
+  line-height: 1.6;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 600px) {
+  .home-hero h1 { font-size: 2.2rem; }
+  .movie-grid { grid-template-columns: 1fr 1fr; }
+  .friend-grid { grid-template-columns: 1fr 1fr; }
+  .pet-card { flex-direction: column; }
+}
